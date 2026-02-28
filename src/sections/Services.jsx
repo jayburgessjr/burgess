@@ -64,7 +64,7 @@ export default function Services() {
               {s.outcomes.map((o, i) => (
                 <li key={i} style={{
                   fontFamily: 'DM Mono, monospace', fontSize: 11,
-                  color: '#444', letterSpacing: '0.1em',
+                  color: '#888', letterSpacing: '0.1em',
                   display: 'flex', alignItems: 'center', gap: 12,
                 }}>
                   <span style={{ color: '#c9a84c' }}>◆</span> {o}

@@ -104,7 +104,7 @@ export default function Pricing() {
             <div style={{
               fontFamily: 'DM Mono, monospace', fontSize: 10,
               letterSpacing: '0.2em', textTransform: 'uppercase',
-              color: p.featured ? '#c9a84c' : '#444',
+              color: p.featured ? '#c9a84c' : '#888',
               marginBottom: 24, marginTop: p.tag ? 16 : 0,
             }}>{p.name}</div>
 
@@ -132,7 +132,7 @@ export default function Pricing() {
                 }}>
                   <span style={{
                     fontFamily: 'DM Mono, monospace', fontSize: 10,
-                    color: '#444', letterSpacing: '0.1em',
+                    color: '#888', letterSpacing: '0.1em',
                   }}>{m.label}</span>
                   <span style={{
                     fontFamily: 'DM Mono, monospace', fontSize: 11,
@@ -146,7 +146,7 @@ export default function Pricing() {
               <div style={{
                 fontFamily: 'DM Mono, monospace', fontSize: 10,
                 letterSpacing: '0.15em', textTransform: 'uppercase',
-                color: '#444', marginBottom: 16,
+                color: '#888', marginBottom: 16,
               }}>Includes</div>
               {p.includes.map((item, i) => (
                 <div key={i} style={{
@@ -165,16 +165,16 @@ export default function Pricing() {
               <div style={{
                 fontFamily: 'DM Mono, monospace', fontSize: 10,
                 letterSpacing: '0.15em', textTransform: 'uppercase',
-                color: '#444', marginBottom: 16,
+                color: '#888', marginBottom: 16,
               }}>Deliverables</div>
               {p.deliverables.map((d, i) => (
                 <div key={i} style={{
                   display: 'flex', gap: 12, marginBottom: 10,
                   alignItems: 'flex-start',
                 }}>
-                  <span style={{ color: '#888', fontSize: 10, marginTop: 4 }}>●</span>
+                  <span style={{ color: '#c9a84c', fontSize: 10, marginTop: 4 }}>●</span>
                   <span style={{
-                    fontSize: 14, color: '#666', lineHeight: 1.5, fontWeight: 300,
+                    fontSize: 14, color: '#888', lineHeight: 1.5, fontWeight: 300,
                   }}>{d}</span>
                 </div>
               ))}
@@ -186,9 +186,9 @@ export default function Pricing() {
             }}>
               <div style={{
                 fontFamily: 'DM Mono, monospace', fontSize: 10,
-                color: '#444', letterSpacing: '0.1em', marginBottom: 8,
+                color: '#888', letterSpacing: '0.1em', marginBottom: 8,
               }}>Best for</div>
-              <p style={{ fontSize: 14, color: '#666', lineHeight: 1.6, fontWeight: 300 }}>
+              <p style={{ fontSize: 14, color: '#888', lineHeight: 1.6, fontWeight: 300 }}>
                 {p.best}
               </p>
             </div>
